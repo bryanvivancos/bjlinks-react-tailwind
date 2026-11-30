@@ -327,7 +327,10 @@ Desarrollador Web e Ingeniero Electrónico y Telecomunicaciones Colegiado. Con +
 - `/imgs/formulario-web-word-img.webp`
 
 ### Otros Assets
-- `/link-square-svgrepo-com.svg` (favicon)
+- `/favicon.ico` (favicon: logo "B." de heybryan en 16, 32 y 48 px, con transparencia)
+- `/apple-touch-icon.png` (ícono de iOS, 180×180)
+- `/imgs/heybryan-logo.webp` y `/imgs/heybryan-logo.ico` (originales del logo, 1254 px y 256 px). Los íconos de arriba salen de `heybryan-logo.webp`. Ningún componente los referencia.
+- La navbar muestra la marca como texto ("BRYAN VIVANCO"), no como imagen.
 - `/Quicksand-VariableFont_wght.woff2` (fuente principal)
 - `sprite.svg` (iconos SVG del sistema)
 
