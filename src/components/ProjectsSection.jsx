@@ -11,6 +11,14 @@ const ProjectsSection = () => {
   const projects = useMemo(() => ({
     personales: [
       {
+        url: 'https://piurainforma.vercel.app/',
+        skillName: 'Next JS, Typescript, Tailwind CSS, shadcn/ui, Supabase, Edge Functions',
+        description: 'Voluntariado tecnológico ante la emergencia climática en Piura: reúne titulares de medios locales, cada uno enlazado a su fuente. Colaboré en frontend, backend, arquitectura y despliegue.',
+        name: 'Piura Informa - Voluntariado tecnológico',
+        skill: 'nextjs',
+        image: '/imgs/piura-informa-img.webp'
+      },
+      {
         url: 'https://vincode.dev',
         skillName: 'Astro, React, Typescript, Tailwind CSS',
         description: 'Mi Startup de desarrollo de software que ofrece soluciones personalizadas para empresas e independientes.',

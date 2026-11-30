@@ -85,37 +85,43 @@ Desarrollador Web e Ingeniero Electrónico y Telecomunicaciones Colegiado
 
 ### 📑 Sección: Proyectos Personales
 
-#### 1. Vincode.dev
+#### 1. Piura Informa - Voluntariado tecnológico (2026)
+- **URL:** https://piurainforma.vercel.app/
+- **Tecnologías:** Next JS, Typescript, Tailwind CSS, shadcn/ui, Supabase y Edge Functions
+- **Descripción:** Voluntariado tecnológico ante la emergencia climática en Piura: reúne titulares de medios locales, cada uno enlazado a su fuente. Colaboré en frontend, backend, arquitectura y despliegue.
+- **Nota:** proyecto colaborativo de impacto social. El scraper lo desarrolló otro integrante del equipo. No es un sistema de verificación de noticias. Imagen: `public/imgs/piura-informa-img.webp` (captura real de producción).
+
+#### 2. Vincode.dev
 - **URL:** https://vincode.dev
 - **Tecnologías:** Astro, React, Typescript y Tailwind CSS
 - **Descripción:** Mi Startup de desarrollo de software que ofrece soluciones personalizadas para empresas e independientes.
 
-#### 2. Tarjeta Digital Profesional
+#### 3. Tarjeta Digital Profesional
 - **URL:** https://bryanvivancosbusiness.vercel.app/
 - **Tecnologías:** React, Typescript y Strapi
 - **Descripción:** Impulsa tu presencia profesional con una tarjeta digital personalizada que reúne todos tus datos de contacto.
 
-#### 3. Quizter App
+#### 4. Quizter App
 - **URL:** https://quizter-web.vercel.app/
 - **Tecnologías:** React, Typescript, Zustand, Material UI y Express.js
 - **Descripción:** Página de preguntas de cultura general en la que pondras a prueba tus conocimientos. Usando Express.js para la API
 
-#### 4. Randomizer App
+#### 5. Randomizer App
 - **URL:** https://randomizer-app-psi.vercel.app/
 - **Tecnologías:** React, Javascript y Tailwind CSS
 - **Descripción:** Web de sorteos, juegos y datos aleatorios.
 
-#### 5. Assist Control
+#### 6. Assist Control
 - **URL:** https://github.com/bryanvivancos/control-asist
 - **Tecnologías:** Python, Django y SQL
 - **Descripción:** Control de asistencias para empresas con Python, Django, SQL Server.
 
-#### 6. Album/Catalog
+#### 7. Album/Catalog
 - **URL:** https://github.com/bryanvivancos/album_project
 - **Tecnologías:** Python, Reflex y Supabase
 - **Descripción:** Plataforma con CRUD completo, muestra un catálogo de items con backend en SUPABASE.
 
-#### 7. Web Scrapping con Python
+#### 8. Web Scrapping con Python
 - **URL:** https://github.com/bryanvivancos/mj-awards-webscrapping
 - **Tecnologías:** Python
 - **Descripción:** Haciendo web scrapping de la página de los premios un cantante en wikipedia.
