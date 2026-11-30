@@ -130,22 +130,28 @@ Desarrollador Web e Ingeniero Electrónico y Telecomunicaciones Colegiado
 
 ### 📑 Sección: Proyectos Para Clientes
 
-#### 1. VIN DISPLAY - Software de Cartelería Digital y Menús Dinámicos
+#### 1. EUFORIA Makeup Store - Tienda online (2026)
+- **URL:** https://euforiamakeup-store.vincode.dev/
+- **Tecnologías:** Next JS, React, Typescript, Tailwind CSS, Supabase y PostgreSQL
+- **Descripción:** Tienda online de maquillaje con catálogo dinámico, variantes de productos, carrito, pedidos por WhatsApp y panel administrativo de productos y pedidos.
+- **Nota:** proyecto comercial desarrollado por Vincode. Imagen: `public/imgs/euforia-makeup-img.webp` (captura real de producción, 1600×1200).
+
+#### 2. VIN DISPLAY - Software de Cartelería Digital y Menús Dinámicos
 - **URL:** https://vincode.dev/services/vin-display
 - **Tecnologías:** React, Typescript y Tailwind CSS
 - **Descripción:** Software de cartelería digital para negocios que desean gestionar su publicidad, menús y promociones de forma dinámica.
 
-#### 2. CatQuiz - Business Card
+#### 3. CatQuiz - Business Card
 - **URL:** https://catquiz-card.vercel.app/
 - **Tecnologías:** React, Typescript, Tailwind CSS y Strapi
 - **Descripción:** Tarjeta digital para Joyeria
 
-#### 3. CatQuiz - Link Bio
+#### 4. CatQuiz - Link Bio
 - **URL:** https://catquizpe.vercel.app/
 - **Tecnologías:** React, Javascript y Tailwind CSS
 - **Descripción:** Link Web para la empresa Catquiz con React.
 
-#### 4. Formulario Web a Word
+#### 5. Formulario Web a Word
 - **URL:** https://github.com/bryanvivancos/formularioweb_a_pdf
 - **Tecnologías:** Python
 - **Descripción:** Plantilla web tipo formulario que pasa las respuestas a un documento Word.

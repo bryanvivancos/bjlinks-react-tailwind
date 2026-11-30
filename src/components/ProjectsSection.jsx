@@ -78,6 +78,14 @@ const ProjectsSection = () => {
 
     clientes: [
       {
+        url: 'https://euforiamakeup-store.vincode.dev/',
+        skillName: 'Next JS, React, Typescript, Tailwind CSS, Supabase, PostgreSQL',
+        description: 'Tienda online de maquillaje con catálogo dinámico, variantes de productos, carrito, pedidos por WhatsApp y panel administrativo de productos y pedidos.',
+        name: 'EUFORIA Makeup Store - Tienda online',
+        skill: 'nextjs',
+        image: '/imgs/euforia-makeup-img.webp'
+      },
+      {
         url: 'https://vinbook.vincode.dev/',
         skillName: 'Next JS, Typescript, Tailwind CSS, Supabase',
         description: 'Cada negocio con su página de citas, panel de administración y notificaciones automáticas — en una sola plataforma.',
